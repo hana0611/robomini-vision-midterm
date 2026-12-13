@@ -66,6 +66,16 @@ def run():
     bg = np.full_like(im1, 20)
     cv2.rectangle(bg, (0, 550), (1279, 719), (255, 65, 0), -1)
     assert not detect(bg, k)[1]
+    # Two adjacent bars also have a midpoint. Their measured long axes differ.
+    for angle in (0, 30, 60, 90):
+        adjacent = np.full_like(im1, 20)
+        for direction in (angle, angle + 90):
+            a = math.radians(direction)
+            center = (640 + 27 * math.cos(a), 360 + 27 * math.sin(a))
+            corners = cv2.boxPoints((center, (22, 10), direction))
+            cv2.fillConvexPoly(adjacent, np.rint(corners).astype(np.int32), (255, 65, 0))
+        assert not detect(adjacent, k)[1], ('adjacent bars', angle)
+    print('PASS: C++ detector rejected 4 adjacent-bar counterexamples.')
     max_ballistic_error = 0.
     for theta in np.linspace(-math.pi, math.pi, 20, endpoint=False):
         target = AXIS + [.35 * math.cos(theta), 0., .35 * math.sin(theta)]
@@ -93,11 +103,25 @@ def run():
         ast.parse(f.read_text(encoding='utf-8'))
     node_source = (Path(__file__).parent / 'vision_node.py').read_text(encoding='utf-8')
     assert '/rune/state' not in node_source and '/rune/hit' not in node_source and '/score' not in node_source
+    # 低帧率恢复：断帧 1.0 s 后仍应立刻给出预测（旧版会清空样本，需要再攒 5 帧）
+    m = Motion()
+    for t in np.arange(0, .30, 1 / 60):
+        a = .3 - 1.05 * t
+        m.update(t, AXIS + [.35 * math.cos(a), 0., .35 * math.sin(a)])
+    t_gap = t + 1.0
+    a_gap = .3 - 1.05 * t_gap
+    m.update(t_gap, AXIS + [.35 * math.cos(a_gap), 0., .35 * math.sin(a_gap)])
+    pred_gap = m.predict(t_gap, .2)
+    assert pred_gap is not None, 'low-rate: prediction lost after a 1 s frame gap'
+    a_end = .3 - 1.05 * (t_gap + .2)
+    gap_error = np.linalg.norm(pred_gap - (AXIS + [.35 * math.cos(a_end), 0., .35 * math.sin(a_end)]))
+    assert gap_error < 1e-3, gap_error
     print(f'PASS: {detection_cases} projected 2/4-bar cases, simultaneous states, blank image, background rejection.')
     print(f'PASS: synthetic PnP max centre error={max_pnp_error:.6f}m; plane centre max error={max_position_error:.6f}m.')
     print(f'PASS: 20 gravity trajectory checks, max error={max_ballistic_error:.9f}m; constant/accelerating phase prediction.')
+    print(f'PASS: low-frame-rate recovery after a 1 s gap (prediction error {gap_error:.2e} m).')
     print('PASS: Python AST syntax; vision does not consume referee state/hit/score topics.')
-    print('NOT TESTED: Ubuntu packages, ROS2 runtime, Gazebo visuals, real match hit counts, official grading.')
+    print('SCOPE: 本脚本只做离线合成数据回归；仿真/实机结果见 结果/ 与 视频/。')
 
 
 if __name__ == '__main__':

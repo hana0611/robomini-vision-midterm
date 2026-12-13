@@ -30,10 +30,10 @@ class Watch(Node):
         self.w.writerow([self.get_clock().now().nanoseconds * 1e-9, *m.mode_hits, m.total, m.penalty, m.balls_fired])
         self.f.flush()
         completed = sum(v >= 5 for v in m.mode_hits)
+        # 观察者只如实记录裁判数据，不替评委打分（自评分数容易在失败轮里造成误读）
         print(f'Valid hits fixed/random/small/big={list(m.mode_hits)}; '
-              f'completed={completed}/4; sim_score={m.total}; penalty={m.penalty}; shots={m.balls_fired}', flush=True)
-        print(f'If all 3 basic tasks receive full marks: estimated assessment={30+10*completed}/70. '
-              'This is a checklist estimate, not an official grade.', flush=True)
+              f'completed={completed}/4; sim_score={m.total}; penalty={m.penalty}; shots={m.balls_fired}',
+              flush=True)
 
 
 p = argparse.ArgumentParser()

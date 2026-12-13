@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+project(nova_vision LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+option(NOVA_SIM "Build the Python extension used by the simulator" ON)
+find_package(OpenCV 4 REQUIRED COMPONENTS core imgproc highgui imgcodecs videoio calib3d)
+
+add_executable(camera_view camera_view.cpp)
+target_link_libraries(camera_view PRIVATE ${OpenCV_LIBS})
+target_compile_options(camera_view PRIVATE -Wall -Wextra)
+
+if(NOVA_SIM)
+  find_package(Python3 REQUIRED COMPONENTS Interpreter Development.Module)
+  find_package(pybind11 CONFIG REQUIRED)
+  pybind11_add_module(nova_cv NO_EXTRAS nova_cv.cpp)
+  target_link_libraries(nova_cv PRIVATE opencv_core opencv_imgproc opencv_calib3d)
+  target_compile_options(nova_cv PRIVATE -Wall -Wextra)
+endif()
