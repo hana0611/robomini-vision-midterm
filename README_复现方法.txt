@@ -1,9 +1,9 @@
 NOVA  视觉算法中期考核    2026-12-13
 
 先看哪一份
-  查看考核证据 → 打开技术说明.pdf 第 1 页，再播放视频/01 和视频/02。
+  查看考核证据 → 打开技术说明.pdf 第 1 页，再播放视频 01、02。视频 03 对应新版虚拟机验证。
   复算已存数据 → 看下面的“快速核对”。只需 Python 3，Windows 也可运行。
-  复现 C++ 视觉 → 用 Ubuntu 24.04，按第一至第四节操作。
+  复现 C++ 视觉 → 用 Ubuntu 24.04，按第一、二节准备环境，再选第三节或第四节运行。
   接相机或测试树莓派 → 直接看第五节。只看画面可以跳过 ROS 2 和 Gazebo。
   版本核对 → 仓库地址.txt 记录 GitHub 基线与随包 Git 提交。
 
@@ -12,17 +12,23 @@ NOVA  视觉算法中期考核    2026-12-13
     python3 scripts/check_results.py
     python3 scripts/check_results.py 结果/虚拟机
     python3 scripts/check_results.py 结果/本次验证
+    python3 scripts/check_results.py 结果/本次验证/单线程复测
 
 Windows 用户把 python3 换成 python。脚本只读取日志。退出码 0 代表四项均达到 5，
 1 代表该轮未完成四阶段，2 提示文件或数据错误。每轮独立核对，不跨轮合计。
 历史主记录输出 4/4，累计 5、5、35、34，首次全部满 5 为仿真第 44.800 秒。
-历史虚拟机轮为 2/4。新版的验证范围与实测数字见技术说明和结果/本次验证。
+历史虚拟机轮为 2/4。新版的三线程和单线程两轮均为 2/4，计数为 5、5、4、0。
+两轮确认最后一块待激活靶超时后手动停止，vm_summary.json 如实保留 interrupted。
+原实测视频 01 约 00:24 看左下角 completed=4/4。视频 03 约 00:02.5 可看到两种灯效及位姿、转角。
 历史视频与数据保留采集当时的版本。视频进度条、仿真时钟和电脑时间各自独立。
 原日志中旧脚本打印的 estimated assessment 是自估值。实际评分以评委判定为准。
+若需对照历史 Python 源码，可按仓库地址.txt 检出后在解压目录运行
+    git -C ../nova-code-check show 5f51b93:code/vision_core.py
+该命令只显示历史文件。以下构建和运行步骤针对 C++ 复核版。
 
 一、准备目录
 
-在 Ubuntu 解压 ZIP，把解压目录移动到主目录并改名为 NOVA_midterm。按 Ctrl+Alt+T 打开终端。粘贴用 Ctrl+Shift+V，停止运行用 Ctrl+C。
+在 Ubuntu 解压 ZIP，将里面的 NOVA_midterm 文件夹移到主目录。打开它应直接看到 scripts、代码和视频。按 Ctrl+Alt+T 打开终端。粘贴用 Ctrl+Shift+V，停止运行用 Ctrl+C。
 
     cd ~/NOVA_midterm
     ls scripts 代码 upstream/robomini_sim
@@ -124,7 +130,7 @@ rejected 表示位姿或几何检查未通过，no_solution 表示尚无有效�
 若看到最后一个待激活靶切换为 None 且计数长期不再变化，保留日志，Ctrl+C 停止，再开新轮。
 
 若虚拟机画面更新很慢，可将第四节运行命令换成 LP_NUM_THREADS=1 /usr/bin/python3 scripts/run_and_record.py。
-程序在 vm_summary.json 记录线程设置，默认使用 3 个软件渲染线程。
+程序在 vm_summary.json 记录线程设置，默认使用 3 个软件渲染线程。两种线程数在本次虚拟机测试中均出现第三阶段停滞。
 
 如果 VirtualBox 输出 eglInitialize failed 或 OpenGL 3.3 is not supported，可用下列命令在本次进程内隔离虚拟显卡，改用 Mesa 软件渲染。用于此问题的命令从本节的 cd 和 export 之后开始：
 
