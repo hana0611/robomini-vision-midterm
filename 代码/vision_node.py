@@ -50,6 +50,9 @@ class Vision(Node):
         self.last_frame = -1.
         self.last_fire = -1e9
         self.last_seen = -1e9
+        self.target_pos = None
+        self.target_stamp = None
+        self.target_valid = False
         self.pub = self.create_publisher(VisionToGimbal, '/vision_to_gimbal', 10)
         self.create_subscription(CameraInfo, '/camera/camera_info', self.on_info, qos_profile_sensor_data)
         self.create_subscription(Image, '/camera/image_raw', self.on_image, qos_profile_sensor_data)
@@ -67,6 +70,14 @@ class Vision(Node):
         self.fwriter.writerow(['sim_s', 'age_s', 'n_groups', 'n_pending', 'pose_ok',
                                'solution_ok', 'fire', 'note'])
         self.n_frames = 0
+        self.debug_control = os.getenv('NOVA_CONTROL_LOG') == '1'
+        self.control_log = None
+        self.control_writer = None
+        if self.debug_control:
+            self.control_log = open(self.outdir / 'control.csv', 'w', newline='')
+            self.control_writer = csv.writer(self.control_log)
+            self.control_writer.writerow(['sim_s', 'image_sim_s', 'mode', 'yaw', 'pitch',
+                                          'yaw_vel', 'pitch_vel', 'target_valid', 'target_sim_s'])
         self.frame_sink = cfg.frame_sink
         self.gui = self.frame_sink is None and bool(os.getenv('DISPLAY') or os.getenv('WAYLAND_DISPLAY'))
         if self.gui:
@@ -105,14 +116,80 @@ class Vision(Node):
                 return left[1] * (1-w) + right[1] * w, left[2] * (1-w) + right[2] * w
         return nearest[1], nearest[2]
 
-    def command(self, yaw=None, pitch=None, fire=False):
+    def command(self, yaw=None, pitch=None, fire=False,
+                yaw_vel=0., pitch_vel=0., yaw_acc=0., pitch_acc=0.):
         m = VisionToGimbal()
         if self.gimbal is None:
             return
         m.mode = 2 if fire else 1
         m.yaw = float(self.gimbal.yaw if yaw is None else yaw)
         m.pitch = float(self.gimbal.pitch if pitch is None else pitch)
+        # The simulator launcher accepts velocity/acceleration feedforward.  Use
+        # the target-trajectory derivative so a tracking gimbal does not have to
+        # build a steady-state position error while the rune is moving.
+        m.yaw_vel = float(yaw_vel)
+        m.pitch_vel = float(pitch_vel)
+        m.yaw_acc = float(yaw_acc)
+        m.pitch_acc = float(pitch_acc)
         self.pub.publish(m)
+        if self.debug_control:
+            now = self.now()
+            self.control_writer.writerow([now, self.last_frame, m.mode, m.yaw, m.pitch,
+                                          m.yaw_vel, m.pitch_vel, int(self.target_valid),
+                                          self.target_stamp if self.target_stamp is not None else -1.])
+            self.control_log.flush()
+
+    def solve_target(self, stamp, pos, age, initial):
+        """Return (aim solution, predicted target, horizon, speed) for one pose."""
+        speed = max(1., float(self.gimbal.bullet_speed))
+        first = aim(pos, speed, initial)
+        if first is None:
+            return None
+        horizon = first[2] + max(age, 0.) + self.cfg.delay
+        future = self.motion.predict(stamp, horizon)
+        if future is None:
+            return None
+        solution = aim(future, speed, initial)
+        if solution is None:
+            return None
+        return solution, future, horizon, speed
+
+    def feedforward(self, stamp, horizon, initial, speed, solution):
+        """Finite-difference the aim setpoint to obtain gimbal velocity feedforward."""
+        dt = 0.02
+        future = self.motion.predict(stamp, horizon + dt)
+        if future is None:
+            return 0., 0.
+        later = aim(future, speed, initial)
+        if later is None:
+            return 0., 0.
+        yaw_vel = (later[0] - solution[0] + math.pi) % (2. * math.pi) - math.pi
+        yaw_vel /= dt
+        pitch_vel = (later[1] - solution[1]) / dt
+        if not (math.isfinite(yaw_vel) and math.isfinite(pitch_vel)):
+            return 0., 0.
+        if abs(yaw_vel) > 3. or abs(pitch_vel) > 3.:
+            return 0., 0.
+        return yaw_vel, pitch_vel
+
+    def aim_continuously(self, now, age, feedback_age):
+        """Keep aiming between camera frames using the latest target prediction."""
+        if (not self.target_valid or self.target_pos is None or
+                self.target_stamp is None or
+                age > self.cfg.stale_process or feedback_age > self.cfg.stale_process):
+            if now - self.last_seen > .15:
+                self.command(0., .22)
+            else:
+                self.command()
+            return
+        initial = (self.gimbal.yaw, self.gimbal.pitch)
+        solved = self.solve_target(self.target_stamp, self.target_pos, age, initial)
+        if solved is None:
+            return
+        solution, _, horizon, speed = solved
+        yaw_vel, pitch_vel = self.feedforward(
+            self.target_stamp, horizon, initial, speed, solution)
+        self.command(solution[0], solution[1], False, yaw_vel, pitch_vel)
 
     def frame_row(self, stamp, age, n_groups, n_pending, pose_ok, solution_ok, fire, note=''):
         """逐帧诊断记录：卡顿时靠它区分"没出图"还是"没算出解"。"""
@@ -133,12 +210,18 @@ class Vision(Node):
             if age > self.cfg.stale_process or feedback_age > self.cfg.stale_process:
                 self.command()
                 self.motion.reset()
+                self.target_valid = False
+            else:
+                # Low frame rate is the main limitation of the software-rendered
+                # VM.  Keep the gimbal tracking the target between frames.
+                self.aim_continuously(now, age, feedback_age)
             return
         self.last_frame = stamp
         actual = self.at_time(stamp)
         if age < -.05 or age > self.cfg.stale_process or actual is None or feedback_age > self.cfg.stale_process:
             self.command()
             self.motion.reset()
+            self.target_valid = False
             self.frame_row(stamp, age, -1, -1, 0, 0, 0, 'stale')
             return
         frame = self.bridge.imgmsg_to_cv2(self.image, desired_encoding='bgr8')
@@ -165,17 +248,17 @@ class Vision(Node):
             if pose is not None and pos is not None and abs(math.hypot(pos[0], pos[2] - .928) - .35) < .10:
                 pose_ok = 1
                 self.last_seen = now
+                self.target_pos = np.array(pos, float)
+                self.target_stamp = stamp
+                self.target_valid = True
                 rv, tv, error = pose
                 lines += [f'PnP t(m): {tv[0]:.3f}, {tv[1]:.3f}, {tv[2]:.3f} | reproj {error:.2f}px',
                           f'PnP r(rad): {rv[0]:.3f}, {rv[1]:.3f}, {rv[2]:.3f} (90deg symmetry)']
                 self.motion.update(stamp, pos)
-                speed = max(1., float(self.gimbal.bullet_speed))
-                first = aim(pos, speed, (self.gimbal.yaw, self.gimbal.pitch))
-                if first is not None:
-                    horizon = first[2] + max(age, 0.) + self.cfg.delay
-                    future = self.motion.predict(stamp, horizon)
-                    if future is not None:
-                        solution = aim(future, speed, (self.gimbal.yaw, self.gimbal.pitch))
+                initial = (self.gimbal.yaw, self.gimbal.pitch)
+                solved = self.solve_target(stamp, pos, age, initial)
+                if solved is not None:
+                    solution, future, horizon, speed = solved
                 if solution is not None:
                     solution_ok = 1
                     yaw, pitch, _ = solution
@@ -183,7 +266,9 @@ class Vision(Node):
                     # 开火额外要求图像足够新：跟踪可以用旧帧，开火不行
                     fire = (self.cfg.fire and abs(dy) < .025 and abs(dp) < .025
                             and now - self.last_fire >= .36 and age < self.cfg.stale_fire)
-                    self.command(yaw, pitch, fire)
+                    yaw_vel, pitch_vel = self.feedforward(
+                        stamp, horizon, initial, speed, solution)
+                    self.command(yaw, pitch, fire, yaw_vel, pitch_vel)
                     if fire:
                         self.last_fire = now
                         fired = 1
@@ -202,10 +287,12 @@ class Vision(Node):
             else:
                 note = 'rejected'
                 self.motion.reset()
+                self.target_valid = False
                 lines += ['Rejected: pose or world circle check failed; NO FIRE']
         else:
             note = 'pending_count'
             self.motion.reset()
+            self.target_valid = False
             lines += [f'Expected ONE pending, found {len(pending)}; NO FIRE']
         if solution is None:
             # Hold last view when target disappears. Home upward quickly: 3 s 换靶窗口里
@@ -235,6 +322,8 @@ class Vision(Node):
             self.command()
         self.log.close()
         self.flog.close()
+        if self.debug_control:
+            self.control_log.close()
         if self.gui:
             cv2.destroyAllWindows()
         print(f'processed {self.n_frames} frames; logs in {self.outdir}', flush=True)
