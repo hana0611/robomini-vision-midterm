@@ -1,0 +1,15 @@
+{
+  "status": "time_limit",
+  "render_threads": "3",
+  "score_last": {
+    "sim_s": "31.295",
+    "fixed_hits": "5",
+    "random_fixed_hits": "5",
+    "small_hits": "4",
+    "big_hits": "0",
+    "sim_score": "550",
+    "penalty": "0",
+    "shots": "14"
+  },
+  "vision_rows": 57
+}

@@ -1,0 +1,37 @@
+{
+  "code_commit": "ddc7155a7619ff050b2408f70510ea35b150b330",
+  "upstream_commit": "7cb65610682e4e8ed74bf958864138d2b225c704",
+  "implementation": "C++17 + Python 3, ROS 2 Jazzy, Gazebo",
+  "vm": {
+    "vcpu": 8,
+    "ram_GiB": 12,
+    "vram_MiB": 256
+  },
+  "parameters": {
+    "LP_NUM_THREADS": 8,
+    "NOVA_CONTROL_LOG": 1,
+    "EGL_PLATFORM": "surfaceless",
+    "GALLIUM_DRIVER": "llvmpipe",
+    "ROS_AUTOMATIC_DISCOVERY_RANGE": "LOCALHOST",
+    "renderer": "cpu",
+    "random_seed": "default, not fixed across runs"
+  },
+  "runs": {
+    "R1": {
+      "checked_20_files": true,
+      "same_binary": true,
+      "cpp_sha256": "da1dbd0990c44175cd90959353e2495ab11a8f85bf95fbd35d1b5b5217415443"
+    },
+    "R2": {
+      "checked_20_files": true,
+      "same_binary": true,
+      "cpp_sha256": "da1dbd0990c44175cd90959353e2495ab11a8f85bf95fbd35d1b5b5217415443"
+    },
+    "R3": {
+      "checked_20_files": true,
+      "same_binary": true,
+      "cpp_sha256": "da1dbd0990c44175cd90959353e2495ab11a8f85bf95fbd35d1b5b5217415443"
+    }
+  },
+  "upstream_files_verified_LF": 73
+}

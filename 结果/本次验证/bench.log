@@ -1,0 +1,6 @@
+OpenCV 4.6.0 one thread; 1280x720; number of detections on adjacent pairs (expected 0)
+November 24 Python [1, 1, 1, 1]
+December C++ [0, 0, 0, 0]
+CPU ms per frame, 8 batches of 32, one warm-up excluded. Detector + PnP on pending frames only.
+November Python median=2.330 batches [2.658, 2.374, 1.987, 2.134, 2.331, 2.329, 2.277, 2.493]
+December C++ median=2.250 batches [2.568, 2.285, 2.118, 2.193, 2.309, 2.382, 2.138, 2.216]

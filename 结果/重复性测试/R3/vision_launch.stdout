@@ -1,0 +1,24 @@
+[INFO] [1797586208.922796619] [nova_vision]: BLUE side only; fire=True; press S to save image, Q to stop.
+[INFO] [1797586208.955983827] [nova_vision]: stale limits: process 0.60s, fire 0.25s
+[INFO] [1797586208.983598254] [nova_vision]: Waiting for /clock, Image, CameraInfo and GimbalToVision...
+processed 181 frames; logs in /nova/repeat18/R3/复现结果/run_20261218_092908_z4Kx/vision
+Traceback (most recent call last):
+  File "/nova/repeat18/R3/scripts/record_vision.py", line 93, in <module>
+    main()
+  File "/nova/repeat18/R3/scripts/record_vision.py", line 87, in main
+    vision_node.main(frame_sink=recorder.show)
+  File "/nova/repeat18/R3/代码/vision_node.py", line 350, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

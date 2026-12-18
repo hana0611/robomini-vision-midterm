@@ -1,0 +1,77 @@
+Valid hits fixed/random/small/big=[0, 0, 0, 0]; completed=0/4; sim_score=0; penalty=0; shots=0
+Valid hits fixed/random/small/big=[0, 0, 0, 0]; completed=0/4; sim_score=0; penalty=0; shots=1
+HIT target=0 valid=True score=30
+Valid hits fixed/random/small/big=[1, 0, 0, 0]; completed=0/4; sim_score=30; penalty=0; shots=1
+Valid hits fixed/random/small/big=[1, 0, 0, 0]; completed=0/4; sim_score=30; penalty=0; shots=2
+HIT target=1 valid=True score=30
+Valid hits fixed/random/small/big=[2, 0, 0, 0]; completed=0/4; sim_score=60; penalty=0; shots=2
+Valid hits fixed/random/small/big=[2, 0, 0, 0]; completed=0/4; sim_score=60; penalty=0; shots=3
+HIT target=4 valid=True score=30
+Valid hits fixed/random/small/big=[3, 0, 0, 0]; completed=0/4; sim_score=90; penalty=0; shots=3
+Valid hits fixed/random/small/big=[3, 0, 0, 0]; completed=0/4; sim_score=90; penalty=0; shots=4
+HIT target=2 valid=True score=30
+Valid hits fixed/random/small/big=[4, 0, 0, 0]; completed=0/4; sim_score=120; penalty=0; shots=4
+Valid hits fixed/random/small/big=[4, 0, 0, 0]; completed=0/4; sim_score=120; penalty=0; shots=5
+HIT target=3 valid=True score=30
+Valid hits fixed/random/small/big=[5, 0, 0, 0]; completed=1/4; sim_score=150; penalty=0; shots=5
+Valid hits fixed/random/small/big=[5, 0, 0, 0]; completed=1/4; sim_score=150; penalty=0; shots=6
+HIT target=3 valid=True score=40
+Valid hits fixed/random/small/big=[5, 1, 0, 0]; completed=1/4; sim_score=190; penalty=0; shots=6
+Valid hits fixed/random/small/big=[5, 1, 0, 0]; completed=1/4; sim_score=190; penalty=0; shots=7
+HIT target=0 valid=True score=40
+Valid hits fixed/random/small/big=[5, 2, 0, 0]; completed=1/4; sim_score=230; penalty=0; shots=7
+Valid hits fixed/random/small/big=[5, 2, 0, 0]; completed=1/4; sim_score=230; penalty=0; shots=8
+HIT target=2 valid=True score=40
+Valid hits fixed/random/small/big=[5, 3, 0, 0]; completed=1/4; sim_score=270; penalty=0; shots=8
+Valid hits fixed/random/small/big=[5, 3, 0, 0]; completed=1/4; sim_score=270; penalty=0; shots=9
+HIT target=1 valid=True score=40
+Valid hits fixed/random/small/big=[5, 4, 0, 0]; completed=1/4; sim_score=310; penalty=0; shots=9
+Valid hits fixed/random/small/big=[5, 4, 0, 0]; completed=1/4; sim_score=310; penalty=0; shots=10
+HIT target=4 valid=True score=40
+Valid hits fixed/random/small/big=[5, 5, 0, 0]; completed=2/4; sim_score=350; penalty=0; shots=10
+Valid hits fixed/random/small/big=[5, 5, 0, 0]; completed=2/4; sim_score=350; penalty=0; shots=11
+HIT target=3 valid=True score=50
+Valid hits fixed/random/small/big=[5, 5, 1, 0]; completed=2/4; sim_score=400; penalty=0; shots=11
+Valid hits fixed/random/small/big=[5, 5, 1, 0]; completed=2/4; sim_score=400; penalty=0; shots=12
+HIT target=2 valid=True score=50
+Valid hits fixed/random/small/big=[5, 5, 2, 0]; completed=2/4; sim_score=450; penalty=0; shots=12
+Valid hits fixed/random/small/big=[5, 5, 2, 0]; completed=2/4; sim_score=450; penalty=0; shots=13
+HIT target=0 valid=True score=50
+Valid hits fixed/random/small/big=[5, 5, 3, 0]; completed=2/4; sim_score=500; penalty=0; shots=13
+Valid hits fixed/random/small/big=[5, 5, 3, 0]; completed=2/4; sim_score=500; penalty=0; shots=14
+HIT target=1 valid=True score=50
+Valid hits fixed/random/small/big=[5, 5, 4, 0]; completed=2/4; sim_score=550; penalty=0; shots=14
+Valid hits fixed/random/small/big=[5, 5, 4, 0]; completed=2/4; sim_score=550; penalty=0; shots=15
+HIT target=4 valid=True score=50
+Valid hits fixed/random/small/big=[5, 5, 5, 0]; completed=3/4; sim_score=600; penalty=0; shots=15
+Valid hits fixed/random/small/big=[5, 5, 5, 0]; completed=3/4; sim_score=600; penalty=0; shots=16
+HIT target=3 valid=True score=60
+Valid hits fixed/random/small/big=[5, 5, 5, 1]; completed=3/4; sim_score=660; penalty=0; shots=16
+Valid hits fixed/random/small/big=[5, 5, 5, 1]; completed=3/4; sim_score=660; penalty=0; shots=17
+HIT target=0 valid=True score=60
+Valid hits fixed/random/small/big=[5, 5, 5, 2]; completed=3/4; sim_score=720; penalty=0; shots=17
+Valid hits fixed/random/small/big=[5, 5, 5, 2]; completed=3/4; sim_score=720; penalty=0; shots=18
+HIT target=2 valid=True score=60
+Valid hits fixed/random/small/big=[5, 5, 5, 3]; completed=3/4; sim_score=780; penalty=0; shots=18
+Valid hits fixed/random/small/big=[5, 5, 5, 3]; completed=3/4; sim_score=780; penalty=0; shots=19
+HIT target=1 valid=True score=60
+Valid hits fixed/random/small/big=[5, 5, 5, 4]; completed=3/4; sim_score=840; penalty=0; shots=19
+Valid hits fixed/random/small/big=[5, 5, 5, 4]; completed=3/4; sim_score=840; penalty=0; shots=20
+HIT target=4 valid=True score=60
+Valid hits fixed/random/small/big=[5, 5, 5, 5]; completed=4/4; sim_score=900; penalty=0; shots=20
+Traceback (most recent call last):
+  File "/nova/repeat18/R1/代码/score_watch.py", line 45, in <module>
+    rclpy.spin(n)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

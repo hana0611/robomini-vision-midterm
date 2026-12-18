@@ -1,0 +1,327 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-17-11-03-02-297181-ubuntu-vm-13211
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: [robomini_sim] sim_root=/root/robomini_sim_nova
+[INFO] [launch.user]: [robomini_sim] world=/root/robomini_sim_nova/worlds/robomini.sdf (name=robomini)
+[INFO] [launch.user]: [robomini_sim] side=blue gui=False auto_advance=True control_mode=auto ammo_mode=unlimited
+[INFO] [launch.user]: [robomini_sim] render_backend=cpu -> CPU (llvmpipe)
+[INFO] [launch.user]: [robomini_sim] bridge config=/tmp/robomini_sim/bridge_blue_robomini.yaml (GZ_PARTITION=robomini_A)
+[INFO] [launch.user]: [robomini_sim] plugin dirs=['/root/robomini_sim_nova/gz_plugins/install/lib', '/root/robomini_sim_nova/gz_plugins/build_nova']
+[INFO] [gz_sim-1]: process started with pid [13239]
+[INFO] [parameter_bridge-2]: process started with pid [13240]
+[INFO] [rune_referee-3]: process started with pid [13241]
+[INFO] [launcher_node-4]: process started with pid [13242]
+[gz_sim-1] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.15.0[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/root/robomini_sim_nova/worlds/robomini.sdf[0m[1;32m].[0m
+[launcher_node-4] [INFO] [1797505388.640502484] [launcher_node]: launcher_node 启动: side=blue default_speed=12.00 m/s fire_rate=3.0/s gimbal_to_vision=100Hz clamp=True
+[parameter_bridge-2] [INFO] [1797505388.934744042] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505388.973546516] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/robomini/model/launcher_blue/link/pitch_link/sensor/camera/image (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.048729500] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/robomini/model/launcher_blue/link/pitch_link/sensor/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.057184256] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/robomini/model/launcher_blue/link/pitch_link/sensor/imu/imu (gz.msgs.IMU) -> /sim/launcher_imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.068033114] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/rune/blue/mode (std_msgs/msg/String) -> /rune/blue/mode (gz.msgs.StringMsg)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.076030574] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/rune/blue/lights (std_msgs/msg/String) -> /rune/blue/lights (gz.msgs.StringMsg)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.085200029] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/rune/blue/hit (gz.msgs.StringMsg) -> /rune/blue/hit (std_msgs/msg/String)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.094055662] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/rune/blue/state (gz.msgs.StringMsg) -> /rune/blue/state (std_msgs/msg/String)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.105348341] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/launcher/blue/gimbal (std_msgs/msg/String) -> /launcher/blue/gimbal (gz.msgs.StringMsg)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.114933997] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/launcher/blue/fire (std_msgs/msg/String) -> /launcher/blue/fire (gz.msgs.StringMsg)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797505389.127390104] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/launcher/blue/state (gz.msgs.StringMsg) -> /launcher/blue/state (std_msgs/msg/String)] (Lazy 0)
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/robomini/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/robomini/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/robomini/remove[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/robomini/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/robomini/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/robomini/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/robomini/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/robomini/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/robomini/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/robomini/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/robomini/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/robomini/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/robomini/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/robomini/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/robomini/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/robomini/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/robomini/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/robomini/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/robomini/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/robomini/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/robomini/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/robomini/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] Configured world '[0m[1;32mrobomini[0m[1;32m' (publish_rate=[0m[1;32m20[0m[1;32m Hz, balls=[0m[1;32m24[0m[1;32m, fire_rate=[0m[1;32m3[0m[1;32m 1/s, gimbal accel limits=[0m[1;32m300[0m[1;32m/[0m[1;32m300[0m[1;32m rad/s^2)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505390.934141001] [rune_referee]: 模式下发: fixed (a=None, omega=None, t0=0.000)
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/robomini[0m[1;32m/control], [[0m[1;32m/world/robomini[0m[1;32m/control/state] and [[0m[1;32m/world/robomini[0m[1;32m/playback/control][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505390.961770093] [rune_referee]: rune_referee 启动: side=blue control_mode=auto ammo_mode=unlimited(quota=10) auto_advance=True world=robomini
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mrobomini[0m[1;32m] initialized with [[0m[1;32mdefault_physics[0m[1;32m] physics profile.[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] energy rune side '[0m[1;32mblue[0m[1;32m' found (hub link=[0m[1;32m37[0m[1;32m, hub joint=[0m[1;32m114[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m: 20 light-bar visuals resolved (5 targets x 4 bars)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] energy rune side '[0m[1;32mred[0m[1;32m' found (hub link=[0m[1;32m75[0m[1;32m, hub joint=[0m[1;32m120[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mred[0m[1;32m: 20 light-bar visuals resolved (5 targets x 4 bars)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mred[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] [0m[1;32mlauncher_blue[0m[1;32m found (yaw/pitch joints=[0m[1;32m148[0m[1;32m/[0m[1;32m149[0m[1;32m, muzzle link=[0m[1;32m146[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] [0m[1;32mlauncher_red[0m[1;32m found (yaw/pitch joints=[0m[1;32m173[0m[1;32m/[0m[1;32m174[0m[1;32m, muzzle link=[0m[1;32m171[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_00[0m[1;32m' found at [0m[1;32m9.55[0m[1;32m [0m[1;32m9.76[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_01[0m[1;32m' found at [0m[1;32m9.73[0m[1;32m [0m[1;32m9.76[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_02[0m[1;32m' found at [0m[1;32m9.91[0m[1;32m [0m[1;32m9.76[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_03[0m[1;32m' found at [0m[1;32m10.09[0m[1;32m [0m[1;32m9.76[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_04[0m[1;32m' found at [0m[1;32m10.27[0m[1;32m [0m[1;32m9.76[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_05[0m[1;32m' found at [0m[1;32m10.45[0m[1;32m [0m[1;32m9.76[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_06[0m[1;32m' found at [0m[1;32m9.55[0m[1;32m [0m[1;32m9.92[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_07[0m[1;32m' found at [0m[1;32m9.73[0m[1;32m [0m[1;32m9.92[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_08[0m[1;32m' found at [0m[1;32m9.91[0m[1;32m [0m[1;32m9.92[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_09[0m[1;32m' found at [0m[1;32m10.09[0m[1;32m [0m[1;32m9.92[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_10[0m[1;32m' found at [0m[1;32m10.27[0m[1;32m [0m[1;32m9.92[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_11[0m[1;32m' found at [0m[1;32m10.45[0m[1;32m [0m[1;32m9.92[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_12[0m[1;32m' found at [0m[1;32m9.55[0m[1;32m [0m[1;32m10.08[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_13[0m[1;32m' found at [0m[1;32m9.73[0m[1;32m [0m[1;32m10.08[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_14[0m[1;32m' found at [0m[1;32m9.91[0m[1;32m [0m[1;32m10.08[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_15[0m[1;32m' found at [0m[1;32m10.09[0m[1;32m [0m[1;32m10.08[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_16[0m[1;32m' found at [0m[1;32m10.27[0m[1;32m [0m[1;32m10.08[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_17[0m[1;32m' found at [0m[1;32m10.45[0m[1;32m [0m[1;32m10.08[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_18[0m[1;32m' found at [0m[1;32m9.55[0m[1;32m [0m[1;32m10.24[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_19[0m[1;32m' found at [0m[1;32m9.73[0m[1;32m [0m[1;32m10.24[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_20[0m[1;32m' found at [0m[1;32m9.91[0m[1;32m [0m[1;32m10.24[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_21[0m[1;32m' found at [0m[1;32m10.09[0m[1;32m [0m[1;32m10.24[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_22[0m[1;32m' found at [0m[1;32m10.27[0m[1;32m [0m[1;32m10.24[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] ball '[0m[1;32mball_23[0m[1;32m' found at [0m[1;32m10.45[0m[1;32m [0m[1;32m10.24[0m[1;32m [0m[1;32m-1.97[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] All contract entities discovered ([0m[1;32m24[0m[1;32m balls). Rune/launcher control active.[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mred[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_collision[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/collision_ground.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_collision[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/collision_highland.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_collision[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/collision_platforms.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_props[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/collision_props.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/robomini/scene/info[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/robomini/scene/deletion[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/robomini/state[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/robomini[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_dark[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_energy_unit_dark.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_white[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_energy_unit_white.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_white[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_exchange_white.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_dark[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_ground_dark.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_team_blue[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_ground_team_blue.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_team_red[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_ground_team_red.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_white[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_ground_white.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_gray[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_highland_gray.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_green[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_highland_green.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_team_blue[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_highland_team_blue.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_team_red[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_highland_team_red.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_team_blue[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_platform_blue.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_team_red[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_platform_red.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mmat_white[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/root/robomini_sim_nova/assets/models/robomini_field/meshes/field_visual_rune_stand_white.obj[0m[1;33m][0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[gz_sim-1] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[parameter_bridge-2] [INFO] [1797505401.848662551] [ros_gz_bridge]: Passing message from ROS std_msgs/msg/String to Gazebo gz.msgs.StringMsg (showing msg only once per type)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_00[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m1[0m[1;32m)[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505450.939362500] [launcher_node]: 发射指令已发送 #1 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":2,"ball":"ball_00","speed":12.000000,"direct":true,"pos":[0.325462,-0.153637,1.027045],"stamp":5.003000}[0m[1;32m segDir=[[0m[1;32m0.164024[0m[1;32m,[0m[1;32m0.965797[0m[1;32m,[0m[1;32m0.200830[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505452.414106212] [rune_referee]: 有效命中: target=2 +30 分 (mode=fixed, control=auto, 累计 30 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505472.418974271] [launcher_node]: 发射指令已发送 #2 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_01[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m2[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":1,"ball":"ball_01","speed":12.000000,"direct":true,"pos":[0.225469,-0.150539,0.663479],"stamp":7.158000}[0m[1;32m segDir=[[0m[1;32m0.116636[0m[1;32m,[0m[1;32m0.992941[0m[1;32m,[0m[1;32m0.021532[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505474.045848598] [rune_referee]: 有效命中: target=1 +30 分 (mode=fixed, control=auto, 累计 60 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505484.910654423] [launcher_node]: 发射指令已发送 #3 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_02[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m3[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":0,"ball":"ball_02","speed":12.000000,"direct":true,"pos":[-0.166846,-0.154754,0.635889],"stamp":8.297000}[0m[1;32m segDir=[[0m[1;32m-0.086783[0m[1;32m,[0m[1;32m0.996194[0m[1;32m,[0m[1;32m0.008107[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505486.591032825] [rune_referee]: 有效命中: target=0 +30 分 (mode=fixed, control=auto, 累计 90 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505522.827216336] [launcher_node]: 发射指令已发送 #4 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_00[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m4[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":3,"ball":"ball_00","speed":12.000000,"direct":true,"pos":[-0.021086,-0.152656,1.257232],"stamp":12.205000}[0m[1;32m segDir=[[0m[1;32m-0.010453[0m[1;32m,[0m[1;32m0.950479[0m[1;32m,[0m[1;32m0.310612[0m[1;32m][0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505524.382389617] [rune_referee]: 有效命中: target=3 +30 分 (mode=fixed, control=auto, 累计 120 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mfixed[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505538.249186481] [launcher_node]: 发射指令已发送 #5 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_01[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m5[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":4,"ball":"ball_01","speed":12.000000,"direct":true,"pos":[-0.337298,-0.155052,0.976379],"stamp":13.862000}[0m[1;32m segDir=[[0m[1;32m-0.170744[0m[1;32m,[0m[1;32m0.969370[0m[1;32m,[0m[1;32m0.176547[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505539.684137934] [rune_referee]: 有效命中: target=4 +30 分 (mode=random_fixed, control=auto, 累计 150 分)
+[rune_referee-3] [INFO] [1797505539.758008005] [rune_referee]: 阶段/轮完成! 当前 mode=random_fixed round=0 auto_advanced=True
+[rune_referee-3] [INFO] [1797505539.785351112] [rune_referee]: 模式下发: random_fixed (a=None, omega=None, t0=13.862)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m[Msg] [0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505542.843029198] [launcher_node]: 发射指令已发送 #6 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_02[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m6[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":4,"ball":"ball_02","speed":12.000000,"direct":true,"pos":[-0.323847,-0.146898,1.048016],"stamp":14.367000}[0m[1;32m segDir=[[0m[1;32m-0.162370[0m[1;32m,[0m[1;32m0.964206[0m[1;32m,[0m[1;32m0.209623[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505544.386278205] [rune_referee]: 有效命中: target=4 +40 分 (mode=random_fixed, control=auto, 累计 190 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505550.706708253] [launcher_node]: 发射指令已发送 #7 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_03[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m7[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":3,"ball":"ball_03","speed":12.000000,"direct":true,"pos":[-0.070258,-0.150842,1.249509],"stamp":15.185000}[0m[1;32m segDir=[[0m[1;32m-0.034822[0m[1;32m,[0m[1;32m0.951195[0m[1;32m,[0m[1;32m0.306621[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505552.320579000] [rune_referee]: 有效命中: target=3 +40 分 (mode=random_fixed, control=auto, 累计 230 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_04[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m8[0m[1;32m)[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505556.867968098] [launcher_node]: 发射指令已发送 #8 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":2,"ball":"ball_04","speed":12.000000,"direct":true,"pos":[0.314885,-0.156081,1.042665],"stamp":15.822000}[0m[1;32m segDir=[[0m[1;32m0.158759[0m[1;32m,[0m[1;32m0.964961[0m[1;32m,[0m[1;32m0.208917[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505558.906588134] [rune_referee]: 有效命中: target=2 +40 分 (mode=random_fixed, control=auto, 累计 270 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505583.738188364] [launcher_node]: 发射指令已发送 #9 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_01[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m9[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":1,"ball":"ball_01","speed":12.000000,"direct":true,"pos":[0.217929,-0.149872,0.666334],"stamp":17.775000}[0m[1;32m segDir=[[0m[1;32m0.112743[0m[1;32m,[0m[1;32m0.993358[0m[1;32m,[0m[1;32m0.023013[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505586.267120012] [rune_referee]: 有效命中: target=1 +40 分 (mode=random_fixed, control=auto, 累计 310 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505618.209553403] [launcher_node]: 发射指令已发送 #10 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_00[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m10[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32mrandom_fixed[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":0,"ball":"ball_00","speed":12.000000,"direct":true,"pos":[-0.186804,-0.156573,0.635442],"stamp":20.313000}[0m[1;32m segDir=[[0m[1;32m-0.097163[0m[1;32m,[0m[1;32m0.995237[0m[1;32m,[0m[1;32m0.007874[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505620.075319985] [rune_referee]: 有效命中: target=0 +40 分 (mode=small, control=auto, 累计 350 分)
+[rune_referee-3] [INFO] [1797505620.080918990] [rune_referee]: 阶段/轮完成! 当前 mode=small round=1 auto_advanced=True
+[rune_referee-3] [INFO] [1797505620.119927740] [rune_referee]: 模式下发: small (a=None, omega=None, t0=20.313)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505649.553409404] [launcher_node]: 发射指令已发送 #11 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_01[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m11[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":2,"ball":"ball_01","speed":12.000000,"direct":true,"pos":[-0.240222,-0.153328,0.676910],"stamp":22.877000}[0m[1;32m segDir=[[0m[1;32m-0.124309[0m[1;32m,[0m[1;32m0.991834[0m[1;32m,[0m[1;32m0.028502[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505651.570478167] [rune_referee]: 有效命中: target=2 +50 分 (mode=small, control=auto, 累计 400 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505664.967721781] [launcher_node]: 发射指令已发送 #12 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_02[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m12[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":3,"ball":"ball_02","speed":12.000000,"direct":true,"pos":[-0.252440,-0.155926,0.689539],"stamp":24.115000}[0m[1;32m segDir=[[0m[1;32m-0.130674[0m[1;32m,[0m[1;32m0.990805[0m[1;32m,[0m[1;32m0.035065[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505667.016240643] [rune_referee]: 有效命中: target=3 +50 分 (mode=small, control=auto, 累计 450 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505702.120528491] [launcher_node]: 发射指令已发送 #13 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_00[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m13[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":4,"ball":"ball_00","speed":12.000000,"direct":true,"pos":[-0.277375,-0.149802,1.123383],"stamp":26.761000}[0m[1;32m segDir=[[0m[1;32m-0.138562[0m[1;32m,[0m[1;32m0.959228[0m[1;32m,[0m[1;32m0.246338[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505704.577603043] [rune_referee]: 有效命中: target=4 +50 分 (mode=small, control=auto, 累计 500 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505832.964442698] [rune_referee]: 3 s 未命中，待激活靶 1 -> 0
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[launcher_node-4] [INFO] [1797505851.048730466] [launcher_node]: 发射指令已发送 #14 speed=12.00 m/s
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] launcher [0m[1;32mblue[0m[1;32m fired [0m[1;32mball_00[0m[1;32m at speed [0m[1;32m12.000000[0m[1;32m m/s (total=[0m[1;32m14[0m[1;32m)[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] HIT /rune/[0m[1;32mblue[0m[1;32m/hit [0m[1;32m{"target":0,"ball":"ball_00","speed":12.000000,"direct":true,"pos":[0.150901,-0.152352,0.614331],"stamp":31.292000}[0m[1;32m segDir=[[0m[1;32m0.078448[0m[1;32m,[0m[1;32m0.996913[0m[1;32m,[0m[1;32m-0.003107[0m[1;32m][0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505853.141476757] [rune_referee]: 有效命中: target=0 +50 分 (mode=small, control=auto, 累计 550 分)
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mpending[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[rune_referee-3] [INFO] [1797505894.032981046] [rune_referee]: 3 s 未命中，待激活靶 1 -> None
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] rune [0m[1;32mblue[0m[1;32m lights applied: [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32moff[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m [0m[1;32m[Msg] [0m[1;32mactive[0m[1;32m[Msg] [0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[gz_sim-1] [1;32m[Msg] [0m[1;32m[RobominiSim] /rune/[0m[1;32mblue[0m[1;32m/mode -> '[0m[1;32msmall[0m[1;32m'[0m[1;32m[0m
+[parameter_bridge-2] [INFO] [1797506332.603138663] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rune_referee-3] Traceback (most recent call last):
+[rune_referee-3]   File "/root/robomini_sim_nova/ros2_ws/install/robomini_sim/lib/robomini_sim/rune_referee", line 33, in <module>
+[rune_referee-3]     sys.exit(load_entry_point('robomini-sim', 'console_scripts', 'rune_referee')())
+[rune_referee-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rune_referee-3]   File "/root/robomini_sim_nova/ros2_ws/build/robomini_sim/robomini_sim/rune_referee.py", line 400, in main
+[rune_referee-3]     rclpy.spin(node)
+[rune_referee-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[rune_referee-3]     executor.spin_once()
+[rune_referee-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[rune_referee-3]     self._spin_once_impl(timeout_sec)
+[rune_referee-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[rune_referee-3]     handler, entity, node = self.wait_for_ready_callbacks(
+[rune_referee-3]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rune_referee-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[rune_referee-3]     return next(self._cb_iter)
+[rune_referee-3]            ^^^^^^^^^^^^^^^^^^^
+[rune_referee-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[rune_referee-3]     raise ExternalShutdownException()
+[rune_referee-3] rclpy.executors.ExternalShutdownException
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 13240]
+[launcher_node-4] Traceback (most recent call last):
+[launcher_node-4]   File "/root/robomini_sim_nova/ros2_ws/install/robomini_sim/lib/robomini_sim/launcher_node", line 33, in <module>
+[launcher_node-4]     sys.exit(load_entry_point('robomini-sim', 'console_scripts', 'launcher_node')())
+[launcher_node-4]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[launcher_node-4]   File "/root/robomini_sim_nova/ros2_ws/build/robomini_sim/robomini_sim/launcher_node.py", line 228, in main
+[launcher_node-4]     rclpy.spin(node)
+[launcher_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[launcher_node-4]     executor.spin_once()
+[launcher_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[launcher_node-4]     self._spin_once_impl(timeout_sec)
+[INFO] [gz_sim-1]: process has finished cleanly [pid 13239]
+[launcher_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[launcher_node-4]     handler, entity, node = self.wait_for_ready_callbacks(
+[launcher_node-4]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[launcher_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[launcher_node-4]     return next(self._cb_iter)
+[launcher_node-4]            ^^^^^^^^^^^^^^^^^^^
+[launcher_node-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[launcher_node-4]     raise ExternalShutdownException()
+[launcher_node-4] rclpy.executors.ExternalShutdownException
+[INFO] [launch]: process[gz_sim-1] was required: shutting down launched system
+[INFO] [launcher_node-4]: sending signal 'SIGINT' to process[launcher_node-4]
+[ERROR] [rune_referee-3]: process has died [pid 13241, exit code 1, cmd '/root/robomini_sim_nova/ros2_ws/install/robomini_sim/lib/robomini_sim/rune_referee --ros-args -r __node:=rune_referee --params-file /tmp/launch_params_9qzuld1v'].
+[ERROR] [launcher_node-4]: process has died [pid 13242, exit code -11, cmd '/root/robomini_sim_nova/ros2_ws/install/robomini_sim/lib/robomini_sim/launcher_node --ros-args -r __node:=launcher_node --params-file /tmp/launch_params_h9_4aqm2'].

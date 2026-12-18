@@ -1,0 +1,26 @@
+NEW RUN: /nova/repeat18/R2/复现结果/run_20261218_091848_H4Pj
+Start simulator, observer and vision in separate terminals. Never change run while they are running.
+NOVA_SCORE_ZERO confirmed
+NOVA_VISION_ROWS confirmed
+NOVA_HITS (0, 0, 0, 0) shots=0 sim_s=0.051000000000000004
+NOVA_HITS (1, 0, 0, 0) shots=1 sim_s=2.5660000000000003
+NOVA_HITS (2, 0, 0, 0) shots=2 sim_s=4.66
+NOVA_HITS (3, 0, 0, 0) shots=3 sim_s=5.594
+NOVA_HITS (4, 0, 0, 0) shots=4 sim_s=6.32
+NOVA_HITS (5, 0, 0, 0) shots=5 sim_s=7.687
+NOVA_HITS (5, 1, 0, 0) shots=6 sim_s=8.646
+NOVA_HITS (5, 2, 0, 0) shots=7 sim_s=9.181000000000001
+NOVA_HITS (5, 3, 0, 0) shots=8 sim_s=11.39
+NOVA_HITS (5, 4, 0, 0) shots=9 sim_s=12.775
+NOVA_HITS (5, 5, 0, 0) shots=10 sim_s=14.523000000000001
+NOVA_HITS (5, 5, 1, 0) shots=11 sim_s=15.166
+NOVA_HITS (5, 5, 2, 0) shots=13 sim_s=16.205000000000002
+NOVA_HITS (5, 5, 3, 0) shots=14 sim_s=17.61
+NOVA_HITS (5, 5, 4, 0) shots=15 sim_s=18.387
+NOVA_HITS (5, 5, 5, 0) shots=16 sim_s=20.271
+NOVA_HITS (5, 5, 5, 1) shots=17 sim_s=25.026
+NOVA_HITS (5, 5, 5, 2) shots=18 sim_s=26.435000000000002
+NOVA_HITS (5, 5, 5, 3) shots=19 sim_s=26.995
+NOVA_HITS (5, 5, 5, 4) shots=20 sim_s=28.421000000000003
+NOVA_HITS (5, 5, 5, 5) shots=21 sim_s=29.218000000000004
+{"status": "all_four_complete", "render_threads": "8", "score_last": {"sim_s": "29.218000000000004", "fixed_hits": "5", "random_fixed_hits": "5", "small_hits": "5", "big_hits": "5", "sim_score": "900", "penalty": "0", "shots": "21"}, "vision_rows": 102}
